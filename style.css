@@ -1,0 +1,89 @@
+:root {
+  --primary-color: #319873;
+  --light: #fff;
+  --dark: #333;
+  --gray: #858585;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 1.2rem;
+  font-family: "Quicksand", sans-serif;
+}
+
+.quote {
+  background: url("./assets/quote-bg.png") no-repeat center;
+  background-size: cover;
+  color: var(--light);
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.quote-img {
+  background-color: var(--primary-color);
+  height: 40px;
+  width: 40px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.quote-img img {
+  width: 24px;
+  height: 24px;
+}
+
+.quote-txt {
+  max-width: 280px;
+  font-weight: 300;
+  margin-bottom: 14px;
+}
+
+.quote-author {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+@media (min-width: 768px) {
+  .quote {
+    height: 535px;
+  }
+
+  .quote-img {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 40px;
+  }
+
+  .quote-img img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .quote-txt {
+    font-size: 3.4rem;
+    margin-bottom: 30px;
+    max-width: 720px;
+  }
+
+  .quote-author {
+    font-size: 2.4rem;
+  }
+}
